@@ -140,7 +140,7 @@ variable "clients" {
 
 variable "secrets_enabled" {
   type        = bool
-  description = "Toggle to create SecretsManger secrets for each client."
+  description = "Toggle to create Secrets Manager secrets for each client."
   default     = true
 }
 
